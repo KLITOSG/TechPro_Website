@@ -4,7 +4,7 @@
   padding: 0;
 }
 body {
-    background-color: #f4f4f4;
+    background-color: #ededed;
 }
 .site-header.container {
     display: flex;
@@ -33,9 +33,9 @@ body {
     
 }
 main .hero {
-    background-color: rgb(247, 227, 190);
+    background-color: rgb(255, 248, 232);
     display:flex;
-    flex-direction: column;
+   
 }
 main .hero h1 {
     font-size: 2rem;
@@ -57,9 +57,29 @@ main .hero .button {
 main .hero .button:hover {
     background-color: #f4f4f4;
 }  
+.features {
+    display: flex;
+}
+.features .card {
+   background-color: white;
+   
+}
+.features .card h2,
+.features .card p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 
-
-
+.features .card p {
+    color: #616161;
+}
+.site-footer .container {
+    display:flex;
+    flex-wrap: wrap;
+}
+.site-footer.container p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #616161;
+}
 
 
 
@@ -77,12 +97,11 @@ main .hero .button:hover {
      align-items: center;
     }
     main .hero {
-        display:flex;
-        flex-direction: column;
-        padding:20px;
-        gap:20px;
-        margin: 20px;
-        border-radius: 6px;
+     flex-direction: column;
+     padding:20px;
+     gap:20px;
+     margin: 20px;
+     border-radius: 6px;
     
     }
     main .hero .button {
@@ -90,4 +109,25 @@ main .hero .button:hover {
      width:140px;
      padding: 8px;
     }
+    .features {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+    .features .card {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        border: 1px solid rgb(221, 221, 221);
+        border-radius: 6px;
+        padding: 20px;
+        gap: 20px;
+       
+    }
+    .site-footer.container{
+     padding: 20px;
+     margin-bottom: 15px;
+     justify-content: center;
+    }
+
 }
